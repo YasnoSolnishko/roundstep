@@ -1,0 +1,28 @@
+{
+  "name": "Roundstep loop maker",
+  "short_name": "Roundstep",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#15121c",
+  "theme_color": "#15121c",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20fill%3D'%2315121c'%2F%3E%3Ccircle%20cx%3D'256'%20cy%3D'256'%20r%3D'150'%20fill%3D'none'%20stroke%3D'%23ff6b4a'%20stroke-width%3D'32'%2F%3E%3Ccircle%20cx%3D'256'%20cy%3D'106'%20r%3D'48'%20fill%3D'%23ffd166'%2F%3E%3Ccircle%20cx%3D'362'%20cy%3D'362'%20r%3D'36'%20fill%3D'%235ee6c8'%2F%3E%3C%2Fsvg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20fill%3D'%2315121c'%2F%3E%3Ccircle%20cx%3D'256'%20cy%3D'256'%20r%3D'150'%20fill%3D'none'%20stroke%3D'%23ff6b4a'%20stroke-width%3D'32'%2F%3E%3Ccircle%20cx%3D'256'%20cy%3D'106'%20r%3D'48'%20fill%3D'%23ffd166'%2F%3E%3Ccircle%20cx%3D'362'%20cy%3D'362'%20r%3D'36'%20fill%3D'%235ee6c8'%2F%3E%3C%2Fsvg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
